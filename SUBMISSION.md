@@ -1,6 +1,6 @@
 # Submission — Erdős Problem #877 (finite partial result)
 
-Repository: REPO_URL_PLACEHOLDER
+Repository: https://github.com/davidbp87-droid/erdos-877-maximal-sumfree-fm62
 Outcome class: PARTIAL (finite exact computation; the problem itself is
 already proved in the literature — see README.md for the statement, the
 exact result, novelty check dated 2026-12-26, and verification commands).
