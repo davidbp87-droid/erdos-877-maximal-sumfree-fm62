@@ -1,5 +1,8 @@
 # Erdős Problem #877 — exact maximal sum-free counts f_m(48..62)
 
+> **Correction / citation update (2026-12-26).** OEIS A121269 has a linked b-file through n=80 (Cariboni), and n=48..62 were already tabulated (submission 1yvq3x). Novelty wording below is reworded/withdrawn: this is a confirmation in that range, not a new tabulation.  This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 Finite partial result only. Problem #877 (Cameron–Erdős) asks to estimate
 f_m(n), the number of maximal sum-free subsets A of {1,...,n} (no a=b+c in A,
 b=c allowed, maximal under inclusion), and whether f_m(n)=o(2^(n/2)).
@@ -16,7 +19,7 @@ Ratios f_m(n)/2^(n/4) at n=48,52,56,60 are about 103.8, 131.6, 163.6,
 201.5 (still rising toward the BLST constants; descriptive only).
 
 ## Novelty check (2026-12-26, before computing)
-OEIS A121269 page lists terms n=0..47 (last 334127) with no b-file link;
+OEIS A121269 has a linked b-file through n=80 (Cariboni); n=48..62 were already tabulated (see correction above);
 Links/Crossrefs checked. Erdős Problem a Day problem page lists no reader
 submission; web/Zenodo/DataCite searches located no December-2026 claim for
 exact f_m values. A Palomar Lean formalisation of the Łuczak–Schoen bound
